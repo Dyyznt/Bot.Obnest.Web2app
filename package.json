@@ -1,0 +1,12 @@
+{
+  "name": "web2apk-bot",
+  "version": "1.0.0",
+  "description": "Bot Telegram untuk convert URL website jadi APK",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}
